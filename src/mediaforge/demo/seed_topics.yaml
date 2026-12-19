@@ -1,0 +1,28 @@
+# Increment 1 demo backlog: 25 distinct evergreen candidate topics for "Engineering Unseen".
+# Component values are the OWNER'S STARTING JUDGMENTS (quality=manual, labeled as demo assumptions).
+# Demand and competition are deliberately left UNKNOWN (null) until signal jobs fetch real data.
+- {title: "How a turbocharger works", angle: "Recycling exhaust energy to force more air into the engine", pillar: cars, audience_fit: 85, visual_suitability: 90, evergreen: 90}
+- {title: "Why jet engines have giant fans", angle: "Bypass ratio: most thrust never touches the combustion chamber", pillar: aircraft, audience_fit: 80, visual_suitability: 85, evergreen: 85}
+- {title: "How suspension bridges carry their load", angle: "Thousands of thin wires, one continuous load path", pillar: infrastructure, audience_fit: 75, visual_suitability: 85, evergreen: 95}
+- {title: "What stops a falling elevator", angle: "Overspeed governors and safety gear, a 170-year-old idea", pillar: machines, audience_fit: 80, visual_suitability: 80, evergreen: 90}
+- {title: "How a CVT gearbox works without gears", angle: "Variable pulleys and a steel belt that pushes", pillar: cars, audience_fit: 75, visual_suitability: 85, evergreen: 85}
+- {title: "Why aircraft wings change shape before landing", angle: "Flaps and slats trade efficiency for low-speed lift", pillar: aircraft, audience_fit: 80, visual_suitability: 85, evergreen: 90}
+- {title: "Why the power grid must stay at 50 Hz", angle: "Frequency as the grid's real-time balance meter", pillar: infrastructure, audience_fit: 70, visual_suitability: 65, evergreen: 90}
+- {title: "How tunnel boring machines build as they dig", angle: "A moving factory that lines the tunnel behind itself", pillar: infrastructure, audience_fit: 80, visual_suitability: 90, evergreen: 85}
+- {title: "What happens inside a lithium-ion cell while charging", angle: "Ions, electrodes and why fast charging wears batteries", pillar: emerging-tech, audience_fit: 85, visual_suitability: 75, evergreen: 80}
+- {title: "How a car differential lets wheels turn at different speeds", angle: "The gearset that makes corners possible", pillar: cars, audience_fit: 80, visual_suitability: 90, evergreen: 95}
+- {title: "How dam spillways survive floods", angle: "Energy dissipation: stilling basins and ski-jump spillways", pillar: infrastructure, audience_fit: 70, visual_suitability: 80, evergreen: 90}
+- {title: "How railway switches move trains between tracks", angle: "Points, frogs and why trains don't derail at junctions", pillar: infrastructure, audience_fit: 70, visual_suitability: 80, evergreen: 90}
+- {title: "Why heat pumps beat electric heaters", angle: "Moving heat uphill instead of making it", pillar: emerging-tech, audience_fit: 75, visual_suitability: 70, evergreen: 85}
+- {title: "How disc brakes turn speed into heat", angle: "Where a car's kinetic energy goes when you stop", pillar: cars, audience_fit: 80, visual_suitability: 85, evergreen: 90}
+- {title: "How hydraulic excavators multiply force", angle: "Pascal's principle at 20 tonnes", pillar: machines, audience_fit: 75, visual_suitability: 85, evergreen: 90}
+- {title: "How a helicopter controls its direction", angle: "Swashplates, collective and cyclic pitch", pillar: aircraft, audience_fit: 80, visual_suitability: 85, evergreen: 90}
+- {title: "Why skyscrapers sway and how dampers stop it", angle: "Tuned mass dampers and wind engineering", pillar: infrastructure, audience_fit: 80, visual_suitability: 80, evergreen: 90}
+- {title: "How a four-stroke engine converts fuel into motion", angle: "Intake, compression, power, exhaust, in slow motion", pillar: cars, audience_fit: 85, visual_suitability: 90, evergreen: 95}
+- {title: "How aircraft pressurization keeps cabins breathable", angle: "Bleed air, outflow valves and the 8,000-foot cabin", pillar: aircraft, audience_fit: 75, visual_suitability: 70, evergreen: 85}
+- {title: "How wind turbines turn their blades into the wind", angle: "Yaw and pitch control systems", pillar: emerging-tech, audience_fit: 70, visual_suitability: 80, evergreen: 80}
+- {title: "How a ship's ballast system keeps it upright", angle: "Stability, metacentre and ballast tanks", pillar: machines, audience_fit: 70, visual_suitability: 75, evergreen: 90}
+- {title: "How anti-lock braking systems prevent skids", angle: "Pulsing brakes faster than any driver can", pillar: cars, audience_fit: 80, visual_suitability: 75, evergreen: 85}
+- {title: "How concrete gets its strength", angle: "Hydration chemistry and why curing takes weeks", pillar: infrastructure, audience_fit: 65, visual_suitability: 65, evergreen: 95}
+- {title: "How GPS knows where you are", angle: "Timing, trilateration and relativity corrections", pillar: emerging-tech, audience_fit: 85, visual_suitability: 75, evergreen: 90}
+- {title: "How a mechanical watch keeps time", angle: "The escapement: releasing energy one tick at a time", pillar: machines, audience_fit: 75, visual_suitability: 90, evergreen: 95}

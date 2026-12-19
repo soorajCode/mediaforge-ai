@@ -1,0 +1,7 @@
+# ADR-0008: Deterministic rendering with FFmpeg, Pillow and Manim
+
+- **Status:** Proposed · 2026-12-19
+- **Context:** BR §3.5 asks for deterministic Python + FFmpeg processing, immutable renders, safe zones, captions, loudness and FFprobe validation.
+- **Decision:** A `ShotManifest` (Pydantic) is the single input to rendering. A typed builder converts it into FFmpeg filtergraphs executed via argument lists (no shell). Text, captions-as-overlay and thumbnails are rasterized by Pillow from brand templates with destination safe-zone masks from the capability profile; diagrams are rendered by Manim to clips and cached as assets. Audio: narration + music ducking + EBU R128 loudness normalization (target configurable per destination; default −14 LUFS integrated, true peak ≤ −1 dBTP — to be verified against current platform guidance). Captions: SRT/VTT from word timestamps (Whisper alignment of our own narration). Encoding: H.264 High, yuv420p, AAC 48 kHz; VideoToolbox hardware encoder locally, libx264 in CI for determinism. Output is written to a temp path, probed, hashed, then atomically moved into the content-addressed store.
+- **Consequences:** + Reproducible, testable (golden ffprobe + keyframe perceptual hashes), no extra runtime. − Complex motion graphics are harder than in a JS renderer.
+- **Alternatives:** MoviePy (slow for long renders); Remotion (strong, but Node stack; free for ≤3-person orgs, automator tier $100/month minimum for a commercial API); Motion Canvas/Revideo (Node). Revisit only if diagram/motion needs exceed Manim.

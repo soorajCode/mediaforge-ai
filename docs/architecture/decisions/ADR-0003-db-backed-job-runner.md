@@ -1,0 +1,7 @@
+# ADR-0003: Own database-backed durable job runner
+
+- **Status:** Proposed · 2026-12-19
+- **Context:** BR requires durable jobs, checkpoints, resumability, cancellation, idempotency, bounded retries and reconciliation before retrying uncertain remote operations. Budget reservation and approval checks must happen *inside* the step transaction.
+- **Decision:** Implement a small runner: `job` and `job_step` tables; workers claim runnable steps with a lease (`UPDATE ... SET lease_until=? WHERE id=? AND (lease_until IS NULL OR lease_until < now)`), heartbeat while running, persist a JSON checkpoint and any `provider_ref` *before* awaiting remote results. Retries use exponential backoff with jitter and a per-step max. Steps are classified `pure`, `idempotent_remote` (provider supports idempotency or lookup) or `non_idempotent_remote` (uncertain outcome ⇒ `NEEDS_REVIEW`). One worker process with a configurable concurrency per capability (e.g. `local_gpu=1`, `cloud_io=4`).
+- **Consequences:** + Exactly the semantics we need, no extra infrastructure, fully testable (kill worker mid-step in tests). − We own ~400 lines of concurrency-sensitive code; mitigated by property and crash tests.
+- **Alternatives:** Celery/RQ + Redis (extra infra, no checkpoint semantics); Huey with SQLite (no step checkpoints/leases model); **DBOS Transact** (MIT; durable workflows, queues, idempotency — but requires Postgres). Re-evaluate DBOS when moving to Postgres at Stage 2; the step interface is designed so steps can be re-hosted as DBOS steps.

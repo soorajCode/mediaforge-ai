@@ -1,0 +1,27 @@
+# Provider price table (per million tokens unless stated). Prices are data, not code (ADR-0006).
+# Vendor entries are examples for costing; the platform is provider-agnostic. Re-verify before live use.
+llm:
+  mock:
+    input_per_mtok: "0.10"
+    output_per_mtok: "0.50"
+    currency: USD
+    source: "simulated"
+    verified_at: "2026-12-19"
+  anthropic/claude-haiku-5-5:
+    input_per_mtok: "0.10"
+    output_per_mtok: "0.50"
+    currency: USD
+    source: https://platform.claude.com/en/docs/about-claude/pricing
+    verified_at: "2026-12-19"
+  anthropic/claude-sonnet-5-5:
+    input_per_mtok: "2.00"
+    output_per_mtok: "10.00"
+    currency: USD
+    source: https://platform.claude.com/en/docs/about-claude/pricing
+    verified_at: "2026-12-19"
+  openai_compatible/local:
+    input_per_mtok: "0"
+    output_per_mtok: "0"
+    currency: USD
+    source: "local model (LM Studio / Ollama / MLX server)"
+    verified_at: "2026-12-19"

@@ -1,0 +1,59 @@
+# Platform capability profiles (BR §2). Only facts verified in official documentation are filled in.
+# Anything null/absent is treated as UNKNOWN = UNSUPPORTED by the software. Re-verify before Increment 4/5.
+- platform: youtube
+  version: "2026-12-19"
+  verified_at: "2026-12-19T10:20:00Z"
+  verified_by: "architecture review (Increment 0)"
+  doc_urls:
+    - https://developers.google.com/youtube/v3/docs/videos/insert
+    - https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits
+    - https://support.google.com/youtube/answer/14328491
+  spec:
+    publishing_modes: [manual_export]        # API upload enabled in Increment 5 only
+    api:
+      videos_insert_daily_calls_default: 100
+      unverified_projects_private_lock: false
+    draft_or_private_supported: true          # privacyStatus private/unlisted exists on videos.insert
+    ai_disclosure_field: native               # altered/synthetic content disclosure in YouTube Studio
+    aspect_ratios: null                       # to verify in Increment 4
+    duration_limits_s: null
+    title_max_chars: null
+    description_max_chars: null
+  notes: Monetization bar for new channels changes on 2027-02-01 (YouTube blog, 2026-08-10).
+- platform: instagram
+  version: "2026-12-19"
+  verified_at: "2026-12-19T10:30:00Z"
+  verified_by: "architecture review (Increment 0)"
+  doc_urls:
+    - https://developers.facebook.com/docs/instagram-platform/content-publishing/
+  spec:
+    publishing_modes: [manual_export]
+    account_types: [professional]
+    api:
+      publish_limit_per_24h: 100
+      media_hosting: public_url_or_resumable_upload_fb_login_for_business
+    carousel:
+      max_items: 10
+      image_format: jpeg
+      crop_to_first_item_aspect: true
+    draft_or_private_supported: null
+    ai_disclosure_field: null
+    aspect_ratios: null
+    duration_limits_s: null
+    caption_max_chars: null
+  notes: Carousel section of the docs mentions 50 posts/24h, conflicting with 100; treat the lower value as binding.
+- platform: facebook
+  version: "2026-12-19"
+  verified_at: "2026-12-19T10:30:00Z"
+  verified_by: "architecture review (Increment 0)"
+  doc_urls:
+    - https://developers.facebook.com/docs/graph-api/reference/page/videos
+    - https://developers.facebook.com/documentation/video-api/guides/reels-publishing
+  spec:
+    publishing_modes: [manual_export]
+    account_types: [page]
+    draft_or_private_supported: null
+    ai_disclosure_field: null
+    aspect_ratios: null
+    duration_limits_s: null
+  notes: Facebook Page connector is conditional (ADR-0011). Fields not yet verified are null.

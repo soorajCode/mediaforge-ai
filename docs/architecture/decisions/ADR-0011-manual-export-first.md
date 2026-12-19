@@ -1,0 +1,6 @@
+# ADR-0011: Manual export packages first; YouTube connector next; Meta conditional
+
+- **Status:** Proposed · 2026-12-19
+- **Context:** Access, app review and quotas are uncertain. Instagram Reels publishing via API fetches the video from a public URL (or resumable upload only for Facebook Login for Business apps), which a laptop should not expose. YouTube currently allows 100 `videos.insert` calls/day by default and states that unverified projects are *not* restricted to private ([docs](https://developers.google.com/youtube/v3/docs/videos/insert)). At ~4 items/week, manual upload takes ≈1 h/week.
+- **Decision:** `manual_export` is a first-class connector implementing the BR §4.1 contract (`get_capabilities`, `validate_variant`, `export_manual_package`, manual `reconcile_status` with owner-supplied URL). Run the entire 90-day pilot on manual export. Build the YouTube connector (private upload, read-back verification) in Increment 5. Build Meta connectors only if measured manual publishing time exceeds an agreed threshold (default 2 h/week) and access is confirmed; they will use short-lived pre-signed object-storage URLs. Third-party schedulers (Postiz, AGPL; heavy stack) are not adopted.
+- **Consequences:** + No dependency on app review for the pilot. − Owner spends ~1 h/week publishing.

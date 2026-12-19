@@ -1,0 +1,6 @@
+# ADR-0004: API-first with a versioned OpenAPI 3.1 contract
+
+- **Status:** Proposed · 2026-12-19
+- **Context:** Studio, a future Flutter app and third parties must use the same engine (BR §8.1). Long renders must not block HTTP requests; phones cannot hold connections open.
+- **Decision:** All functionality is exposed under `/api/v1`. The contract (`docs/api/openapi.yaml`) is reviewed like code; FastAPI implementation is tested against it with Schemathesis, and a breaking-change check (`oasdiff`) runs in CI. Conventions: asynchronous jobs return `202` + `Location`; `Idempotency-Key` header required on all POSTs that create jobs, approvals, publications or spend; request hashing rejects key reuse with a different body (`409`); errors use RFC 9457 `application/problem+json` with stable `type` URIs; cursor pagination; stage-level progress (no fake percentages); short-lived signed download URLs for assets. Social publication endpoints are separate from generation/export; creating media never authorizes posting. Clients are generated (TypeScript now, Dart later).
+- **Consequences:** + Studio is just the first client; an independent mock client proves decoupling (BR §11). − Some Studio features take slightly longer because they must be designed as API resources first.

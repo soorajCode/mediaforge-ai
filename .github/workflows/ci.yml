@@ -1,0 +1,113 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: python (${{ matrix.os }}, sqlite)
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-14] # macos-14 is Apple Silicon, same family as the owner's M1 Pro
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --locked
+      - name: Lint, import rules and types
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          uv run ruff check src tests clients migrations scripts
+          uv run ruff format --check src tests clients migrations scripts
+          uv run lint-imports
+          uv run mypy
+          uv run mypy --strict clients/mock_client/src
+      - name: Tests
+        run: uv run pytest --cov=mediaforge --cov-report=term-missing:skip-covered
+      - name: Semantic dedupe with the real embedding model (downloads bge-small)
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          uv sync --locked --extra embeddings
+          uv run pytest -m requires_model -q -rs
+      - name: Dependency audit
+        if: matrix.os == 'ubuntu-latest'
+        run: uv run pip-audit --skip-editable
+
+  postgres:
+    name: python (ubuntu-latest, postgres 16)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: mf
+          POSTGRES_PASSWORD: mf
+          POSTGRES_DB: mediaforge_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U mf" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      MEDIAFORGE_TEST_POSTGRES_URL: postgresql+psycopg://mf:mf@127.0.0.1:5432/mediaforge_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - run: uv sync --locked
+      - run: uv run pytest
+
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm --prefix web ci
+      - run: npm --prefix web run typecheck
+      - run: npm --prefix web test
+      - run: npm --prefix web run build
+      - run: npm --prefix web audit --omit=dev
+
+  contract:
+    name: contract is in sync
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: uv sync --locked
+      - run: npm --prefix web ci
+      - run: make contract
+      - name: Generated files must be committed
+        run: git diff --exit-code -- docs/api web/src/api/schema.d.ts
+
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
