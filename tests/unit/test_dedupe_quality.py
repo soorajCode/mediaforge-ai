@@ -51,7 +51,10 @@ def test_semantic_model_meets_targets():
         emb = FastEmbedEmbedder()
     except Exception as e:  # model download blocked
         pytest.skip(f"embedding model unavailable: {e}")
+    for t in (0.80, 0.82, 0.84, 0.85, 0.86, 0.87, 0.88, 0.89, 0.90, 0.91, 0.92, 0.93):
+        sp, sr = metrics(emb, t)
+        print(f"fastembed sweep threshold={t:.2f} precision={sp:.3f} recall={sr:.3f}")
     p, r = metrics(emb, emb.default_threshold)
-    print(f"fastembed: precision={p:.3f} recall={r:.3f}")
+    print(f"fastembed: threshold={emb.default_threshold} precision={p:.3f} recall={r:.3f}")
     assert p >= 0.9
     assert r >= 0.8

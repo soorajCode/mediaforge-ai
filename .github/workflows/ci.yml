@@ -19,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-14] # macos-14 is Apple Silicon, same family as the owner's M1 Pro
+        os: [ubuntu-latest, macos-latest] # macos-latest is Apple Silicon, same family as the owner's M1 Pro
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -41,7 +41,7 @@ jobs:
         if: matrix.os == 'ubuntu-latest'
         run: |
           uv sync --locked --extra embeddings
-          uv run pytest -m requires_model -q -rs
+          uv run pytest -m requires_model -q -rs -s
       - name: Dependency audit
         if: matrix.os == 'ubuntu-latest'
         run: uv run pip-audit --skip-editable
