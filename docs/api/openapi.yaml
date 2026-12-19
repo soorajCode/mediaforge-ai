@@ -78,40 +78,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/BrandPage'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
     post:
       tags:
       - Brands
@@ -146,40 +146,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Brand'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /brands/{brand_id}:
     get:
       tags:
@@ -203,40 +203,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Brand'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /brands/{brand_id}/destination-accounts:
     get:
       tags:
@@ -263,40 +263,40 @@ paths:
                   $ref: '#/components/schemas/DestinationAccount'
                 title: Response Listdestinationaccounts
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
     post:
       tags:
       - Brands
@@ -337,40 +337,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/DestinationAccount'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /capability-profiles:
     get:
       tags:
@@ -388,35 +388,35 @@ paths:
                 type: array
                 title: Response Listcapabilityprofiles
         '400':
-          description: Bad Request
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
         '401':
-          description: Unauthorized
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
         '404':
-          description: Not Found
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
         '409':
-          description: Conflict
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
         '422':
-          description: Unprocessable Content
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
@@ -478,40 +478,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/TopicPage'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
     post:
       tags:
       - Topics
@@ -552,40 +552,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Topic'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /topics/{topic_id}:
     get:
       tags:
@@ -609,40 +609,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/TopicDetail'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /topics/{topic_id}/evidence:
     post:
       tags:
@@ -684,40 +684,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/TopicDetail'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /topics/{topic_id}/score-override:
     post:
       tags:
@@ -759,40 +759,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/ScoreCard'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /topics/{topic_id}/transitions:
     post:
       tags:
@@ -834,40 +834,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Topic'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /brands/{brand_id}/angle-jobs:
     post:
       tags:
@@ -911,47 +911,47 @@ paths:
               schema:
                 $ref: '#/components/schemas/Job'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
         '402':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Payment Required
   /topics/{topic_id}/signal-jobs:
     post:
       tags:
@@ -995,40 +995,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Job'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /jobs:
     get:
       tags:
@@ -1081,40 +1081,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/JobPage'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /jobs/{job_id}:
     get:
       tags:
@@ -1138,40 +1138,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Job'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /jobs/{job_id}/cancel:
     post:
       tags:
@@ -1211,40 +1211,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Job'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /jobs/{job_id}/resume:
     post:
       tags:
@@ -1287,40 +1287,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Job'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /audit-events:
     get:
       tags:
@@ -1359,40 +1359,40 @@ paths:
                   $ref: '#/components/schemas/AuditEventOut'
                 title: Response Listauditevents
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /budgets:
     get:
       tags:
@@ -1422,40 +1422,40 @@ paths:
                   $ref: '#/components/schemas/BudgetOut'
                 title: Response Listbudgets
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
     post:
       tags:
       - Usage
@@ -1491,40 +1491,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/BudgetOut'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /kill-switches:
     get:
       tags:
@@ -1544,40 +1544,40 @@ paths:
                   $ref: '#/components/schemas/KillSwitchOut'
                 title: Response Listkillswitches
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
     post:
       tags:
       - Usage
@@ -1613,40 +1613,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/KillSwitchOut'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /usage:
     get:
       tags:
@@ -1679,40 +1679,40 @@ paths:
               schema:
                 $ref: '#/components/schemas/Usage'
         '400':
+          description: Malformed request
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Bad Request
         '401':
+          description: Missing or invalid owner token
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unauthorized
         '404':
+          description: Not found (or owned by someone else)
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Not Found
         '409':
+          description: 'Conflict: invalid transition, stale version or idempotency key reuse'
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Conflict
         '422':
+          description: Validation failed
           content:
             application/problem+json: {}
             application/json:
               schema:
                 $ref: '#/components/schemas/Problem'
-          description: Unprocessable Content
   /projects:
     get:
       tags:

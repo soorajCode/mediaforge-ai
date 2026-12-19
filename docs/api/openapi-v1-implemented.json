@@ -2005,7 +2005,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2016,7 +2016,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2027,7 +2027,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2038,7 +2038,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2049,7 +2049,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2117,7 +2117,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2128,7 +2128,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2139,7 +2139,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2150,7 +2150,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2161,7 +2161,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2228,7 +2228,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2239,7 +2239,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2250,7 +2250,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2261,7 +2261,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2272,7 +2272,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2320,7 +2320,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2331,7 +2331,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2342,7 +2342,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2353,7 +2353,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2364,7 +2364,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2443,7 +2443,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2454,7 +2454,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "402": {
             "content": {
@@ -2465,7 +2465,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Payment Required"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "404": {
             "content": {
@@ -2476,7 +2476,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2487,7 +2487,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2498,7 +2498,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2551,7 +2551,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2562,7 +2562,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2573,7 +2573,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2584,7 +2584,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2595,7 +2595,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2671,7 +2671,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2682,7 +2682,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2693,7 +2693,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2704,7 +2704,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2715,7 +2715,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2809,7 +2809,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2820,7 +2820,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2831,7 +2831,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2842,7 +2842,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2853,7 +2853,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -2929,7 +2929,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -2940,7 +2940,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -2951,7 +2951,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -2962,7 +2962,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -2973,7 +2973,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3033,7 +3033,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3044,7 +3044,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3055,7 +3055,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3066,7 +3066,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3077,7 +3077,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3145,7 +3145,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3156,7 +3156,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3167,7 +3167,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3178,7 +3178,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3189,7 +3189,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3230,7 +3230,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3241,7 +3241,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3252,7 +3252,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3263,7 +3263,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3274,7 +3274,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3389,7 +3389,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3400,7 +3400,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3411,7 +3411,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3422,7 +3422,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3433,7 +3433,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3481,7 +3481,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3492,7 +3492,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3503,7 +3503,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3514,7 +3514,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3525,7 +3525,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3594,7 +3594,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3605,7 +3605,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3616,7 +3616,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3627,7 +3627,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3638,7 +3638,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3717,7 +3717,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3728,7 +3728,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3739,7 +3739,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3750,7 +3750,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3761,7 +3761,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3802,7 +3802,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3813,7 +3813,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3824,7 +3824,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3835,7 +3835,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3846,7 +3846,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -3914,7 +3914,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -3925,7 +3925,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -3936,7 +3936,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -3947,7 +3947,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -3958,7 +3958,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -4006,7 +4006,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -4017,7 +4017,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -4028,7 +4028,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -4039,7 +4039,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -4050,7 +4050,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -4128,7 +4128,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -4139,7 +4139,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -4150,7 +4150,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -4161,7 +4161,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -4172,7 +4172,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -4250,7 +4250,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -4261,7 +4261,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -4272,7 +4272,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -4283,7 +4283,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -4294,7 +4294,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -4373,7 +4373,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -4384,7 +4384,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -4395,7 +4395,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -4406,7 +4406,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -4417,7 +4417,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -4496,7 +4496,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -4507,7 +4507,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -4518,7 +4518,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -4529,7 +4529,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -4540,7 +4540,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [
@@ -4605,7 +4605,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Bad Request"
+            "description": "Malformed request"
           },
           "401": {
             "content": {
@@ -4616,7 +4616,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unauthorized"
+            "description": "Missing or invalid owner token"
           },
           "404": {
             "content": {
@@ -4627,7 +4627,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Not Found"
+            "description": "Not found (or owned by someone else)"
           },
           "409": {
             "content": {
@@ -4638,7 +4638,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Conflict"
+            "description": "Conflict: invalid transition, stale version or idempotency key reuse"
           },
           "422": {
             "content": {
@@ -4649,7 +4649,7 @@
               },
               "application/problem+json": {}
             },
-            "description": "Unprocessable Content"
+            "description": "Validation failed"
           }
         },
         "security": [

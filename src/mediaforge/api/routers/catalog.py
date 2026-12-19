@@ -13,8 +13,19 @@ from mediaforge.catalog import service as cat
 from mediaforge.catalog.models import CapabilityProfile
 
 router = APIRouter(tags=["Brands"])
-PROBLEM = {"model": S.Problem, "content": {"application/problem+json": {}}}
-ERRORS: dict[int | str, dict[str, Any]] = {400: PROBLEM, 401: PROBLEM, 404: PROBLEM, 409: PROBLEM, 422: PROBLEM}
+# Explicit descriptions: FastAPI otherwise uses Python's HTTPStatus phrases, which differ between
+# Python versions (422 is "Unprocessable Entity" in 3.12, "Unprocessable Content" in 3.13).
+_DESCRIPTIONS = {
+    400: "Malformed request",
+    401: "Missing or invalid owner token",
+    404: "Not found (or owned by someone else)",
+    409: "Conflict: invalid transition, stale version or idempotency key reuse",
+    422: "Validation failed",
+}
+ERRORS: dict[int | str, dict[str, Any]] = {
+    code: {"model": S.Problem, "description": text, "content": {"application/problem+json": {}}}
+    for code, text in _DESCRIPTIONS.items()
+}
 
 
 @router.get("/brands", response_model=S.BrandPage, operation_id="listBrands", responses=ERRORS)

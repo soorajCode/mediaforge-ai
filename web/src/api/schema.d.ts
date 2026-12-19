@@ -1013,7 +1013,7 @@ export interface operations {
                     "application/json": components["schemas"]["AuditEventOut"][];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1023,7 +1023,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1033,7 +1033,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1043,7 +1043,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1053,7 +1053,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1086,7 +1086,7 @@ export interface operations {
                     "application/json": components["schemas"]["BrandPage"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1096,7 +1096,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1106,7 +1106,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1116,7 +1116,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1126,7 +1126,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1163,7 +1163,7 @@ export interface operations {
                     "application/json": components["schemas"]["Brand"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1173,7 +1173,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1183,7 +1183,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1193,7 +1193,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1203,7 +1203,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1235,7 +1235,7 @@ export interface operations {
                     "application/json": components["schemas"]["Brand"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1245,7 +1245,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1255,7 +1255,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1265,7 +1265,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1275,7 +1275,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1314,7 +1314,7 @@ export interface operations {
                     "application/json": components["schemas"]["Job"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1324,7 +1324,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1334,7 +1334,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Payment Required */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             402: {
                 headers: {
                     [name: string]: unknown;
@@ -1344,7 +1344,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1354,7 +1354,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1364,7 +1364,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1396,7 +1396,7 @@ export interface operations {
                     "application/json": components["schemas"]["DestinationAccount"][];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1406,7 +1406,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1416,7 +1416,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1426,7 +1426,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1436,7 +1436,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1475,7 +1475,7 @@ export interface operations {
                     "application/json": components["schemas"]["DestinationAccount"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1485,7 +1485,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1495,7 +1495,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1505,7 +1505,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1515,7 +1515,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1551,7 +1551,7 @@ export interface operations {
                     "application/json": components["schemas"]["TopicPage"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1561,7 +1561,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1571,7 +1571,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1581,7 +1581,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1591,7 +1591,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1630,7 +1630,7 @@ export interface operations {
                     "application/json": components["schemas"]["Topic"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1640,7 +1640,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1650,7 +1650,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1660,7 +1660,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1670,7 +1670,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1702,7 +1702,7 @@ export interface operations {
                     "application/json": components["schemas"]["BudgetOut"][];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1712,7 +1712,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1722,7 +1722,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1732,7 +1732,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1742,7 +1742,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1779,7 +1779,7 @@ export interface operations {
                     "application/json": components["schemas"]["BudgetOut"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1789,7 +1789,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1799,7 +1799,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1809,7 +1809,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1819,7 +1819,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1849,7 +1849,7 @@ export interface operations {
                     "application/json": components["schemas"]["CapabilityProfile"][];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1859,7 +1859,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1869,7 +1869,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1879,7 +1879,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1889,7 +1889,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -1943,7 +1943,7 @@ export interface operations {
                     "application/json": components["schemas"]["JobPage"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -1953,7 +1953,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -1963,7 +1963,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -1973,7 +1973,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -1983,7 +1983,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2015,7 +2015,7 @@ export interface operations {
                     "application/json": components["schemas"]["Job"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2025,7 +2025,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2035,7 +2035,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2045,7 +2045,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2055,7 +2055,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2090,7 +2090,7 @@ export interface operations {
                     "application/json": components["schemas"]["Job"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2100,7 +2100,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2110,7 +2110,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2120,7 +2120,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2130,7 +2130,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2169,7 +2169,7 @@ export interface operations {
                     "application/json": components["schemas"]["Job"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2179,7 +2179,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2189,7 +2189,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2199,7 +2199,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2209,7 +2209,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2239,7 +2239,7 @@ export interface operations {
                     "application/json": components["schemas"]["KillSwitchOut"][];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2249,7 +2249,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2259,7 +2259,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2269,7 +2269,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2279,7 +2279,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2316,7 +2316,7 @@ export interface operations {
                     "application/json": components["schemas"]["KillSwitchOut"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2326,7 +2326,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2336,7 +2336,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2346,7 +2346,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2356,7 +2356,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2388,7 +2388,7 @@ export interface operations {
                     "application/json": components["schemas"]["TopicDetail"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2398,7 +2398,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2408,7 +2408,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2418,7 +2418,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2428,7 +2428,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2467,7 +2467,7 @@ export interface operations {
                     "application/json": components["schemas"]["TopicDetail"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2477,7 +2477,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2487,7 +2487,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2497,7 +2497,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2507,7 +2507,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2546,7 +2546,7 @@ export interface operations {
                     "application/json": components["schemas"]["ScoreCard"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2556,7 +2556,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2566,7 +2566,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2576,7 +2576,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2586,7 +2586,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2625,7 +2625,7 @@ export interface operations {
                     "application/json": components["schemas"]["Job"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2635,7 +2635,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2645,7 +2645,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2655,7 +2655,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2665,7 +2665,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2704,7 +2704,7 @@ export interface operations {
                     "application/json": components["schemas"]["Topic"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2714,7 +2714,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2724,7 +2724,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2734,7 +2734,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2744,7 +2744,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -2777,7 +2777,7 @@ export interface operations {
                     "application/json": components["schemas"]["Usage"];
                 };
             };
-            /** @description Bad Request */
+            /** @description Malformed request */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -2787,7 +2787,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unauthorized */
+            /** @description Missing or invalid owner token */
             401: {
                 headers: {
                     [name: string]: unknown;
@@ -2797,7 +2797,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Not Found */
+            /** @description Not found (or owned by someone else) */
             404: {
                 headers: {
                     [name: string]: unknown;
@@ -2807,7 +2807,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Conflict */
+            /** @description Conflict: invalid transition, stale version or idempotency key reuse */
             409: {
                 headers: {
                     [name: string]: unknown;
@@ -2817,7 +2817,7 @@ export interface operations {
                     "application/problem+json": unknown;
                 };
             };
-            /** @description Unprocessable Content */
+            /** @description Validation failed */
             422: {
                 headers: {
                     [name: string]: unknown;
