@@ -1,0 +1,7 @@
+# Fake credentials used to prove log redaction works.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "redaction test fixtures"
+paths = ['''tests/unit/test_logging_redaction\.py''']
