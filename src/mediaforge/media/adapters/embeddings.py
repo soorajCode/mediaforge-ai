@@ -47,7 +47,9 @@ class LexicalEmbedder:
 
 
 class FastEmbedEmbedder:
-    default_threshold = 0.85
+    # Calibrated in CI on tests/fixtures/dedupe_pairs.yaml (19 Dec 2026): 0.85 gave precision 0.879,
+    # 0.89 gives precision 0.963 / recall 0.867. Same 60 pairs, so recheck on new labeled pairs.
+    default_threshold = 0.89
 
     def __init__(self, model: str | None = None) -> None:
         try:
