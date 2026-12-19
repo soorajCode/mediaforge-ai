@@ -17,8 +17,11 @@ $ openapi-spec-validator docs/api/openapi.yaml docs/api/openapi-v1-implemented.j
 ```
 
 Database tests run twice, once on SQLite (WAL, `BEGIN IMMEDIATE`) and once on PostgreSQL 16, through
-the `db_url_kind` fixture. Environment: Linux container, Python 3.13, Node 22. CI repeats this on Ubuntu
-(SQLite and PostgreSQL) and on macOS 14 (Apple Silicon).
+the `db_url_kind` fixture. Environment: Linux container, Python 3.13, Node 22.
+
+GitHub Actions run [50518014784](https://github.com/soorajCode/mediaforge-ai/actions/runs/50518014784)
+(commit 835f3f1) is green on every job: Ubuntu SQLite with lint, types, audit and the real bge-small
+model; Ubuntu PostgreSQL 16; macOS on Apple Silicon; Studio; contract sync; gitleaks.
 
 ## Criteria
 
